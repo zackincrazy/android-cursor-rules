@@ -1,0 +1,1 @@
+# android-cursor-rules
